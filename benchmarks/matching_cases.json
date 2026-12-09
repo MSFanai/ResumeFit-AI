@@ -1,0 +1,10 @@
+[
+ {"name":"AI versus software role", "jd":"Required: Python, Machine Learning\nPreferred: NLP", "better":"Python, machine learning, natural language processing", "worse":"Java, Spring Boot, SQL", "expected":"greater"},
+ {"name":"Software versus AI role", "jd":"Required: Java, Spring Boot, REST API, SQL\nPreferred: React", "better":"Java, Spring Boot, REST APIs, SQL, React", "worse":"Python, PyTorch, NLP", "expected":"greater"},
+ {"name":"Alternative framework", "jd":"Required: TensorFlow or PyTorch", "better":"TensorFlow", "worse":"PyTorch", "expected":"equal"},
+ {"name":"Required outweighs preferred", "jd":"Required: Python, SQL\nPreferred: Git, Docker, React", "better":"Python, SQL", "worse":"Git, Docker, React", "expected":"greater"},
+ {"name":"No evidence for negated skill", "jd":"Required: AWS", "better":"AWS project", "worse":"No experience with AWS", "expected":"greater"},
+ {"name":"Exact token boundary", "jd":"Required: Java", "better":"Java", "worse":"JavaScript", "expected":"greater"},
+ {"name":"Equivalent acronyms", "jd":"Required: NLP, REST API", "better":"Natural language processing, REST APIs", "worse":"NLP, REST API", "expected":"equal"},
+ {"name":"Education is not a technical skill", "jd":"Required qualifications:\nA degree in\nData Science\nComputer Science\nRequired skills: Python", "better":"Python", "worse":"Data Science", "expected":"greater"}
+]
