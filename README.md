@@ -877,6 +877,61 @@ See [UPGRADE.md](UPGRADE.md) for detailed Windows upgrade instructions.
 | [UPGRADE.md](UPGRADE.md) | Safe database migration and upgrade instructions |
 | [LICENSE](LICENSE) | Proprietary copyright and usage notice |
 
+## Application Showcase
+
+The following screenshots demonstrate ResumeFit AI using fictional candidate profiles, projects, credentials, experiences, and job opportunities. All demonstration records are synthetic and do not represent the author's actual qualifications.
+
+### 1. Intelligent Resume Studio
+
+Job-specific resume generation, hybrid semantic matching, skill coverage analysis, and live one-page resume preview.
+
+![Resume Studio](docs/screenshots/resume-preview.png)
+
+### 2. Career Portfolio Management
+
+Centralized management of projects, certifications, badges, technical skills, education, experience, and achievements.
+
+![Career Portfolio](docs/screenshots/my-portfolio.png)
+
+### 3. Intelligent Recommendations
+
+Evidence-based recommendations using semantic embeddings, TF-IDF, and relevance ranking to identify suitable portfolio records.
+
+![AI Recommendations](docs/screenshots/ai-recommendations.png)
+
+### 4. Requirements and Eligibility Analysis
+
+Identification of required skills, preferred skills, missing competencies, and eligibility criteria requiring manual verification.
+
+![Requirements and Eligibility](docs/screenshots/ai-requirements.png)
+
+### 5. Responsible AI and Safety Validation
+
+Local Qwen 2.5 integration through Ollama, with wording validation and human review before applying changes. This example demonstrates a model-generated edit rejected by the safety mechanism.
+
+![AI Safety Review](docs/screenshots/ai-safety-review.png)
+
+### 6. Resume Analyzer and ATS Checks
+
+Resume analysis, job-description matching, missing skill detection, keyword similarity, and actionable improvement suggestions.
+
+Scores are heuristic estimates, not actual employer ATS results or hiring probabilities.
+
+![Resume Analyzer](docs/screenshots/resume-analyzer.png)
+
+### 7. Job Application Tracking
+
+Centralized application management with status tracking, deadlines, follow-ups, search, filtering, and CSV export.
+
+![Application Tracking](docs/screenshots/applications.png)
+
+### 8. Dark Mode Interface
+
+An alternative dark theme for a comfortable and consistent workspace experience.
+
+![Dark Mode](docs/screenshots/dark-mode.png)
+
+
 ## Author
 
 **M.S. Fanai**
